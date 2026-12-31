@@ -1,0 +1,55 @@
+================================================================================
+SnapCore — Third-Party Software Notices and Licenses
+================================================================================
+
+SnapCore incorporates or distributes the following third-party software
+components. Their respective copyright notices, licenses, and source code
+locations are listed below.
+
+--------------------------------------------------------------------------------
+1. FFmpeg (Bundled external executable: ffmpeg.exe)
+--------------------------------------------------------------------------------
+SnapCore uses FFmpeg as an unmodified, standalone external executable invoked
+via command line for video recording, Replay Mode, video playback, and video
+trimming/cropping. SnapCore is not affiliated with or endorsed by the FFmpeg
+project. "FFmpeg" is a trademark of Fabrice Bellard.
+
+- Bundled Version : n9.1-70-g8012bd6348-20261231 (win64-lgpl-9.1)
+- Build Origin    : BtbN/FFmpeg-Builds (LGPL v3 static build; compiled WITHOUT
+                    --enable-gpl and WITHOUT --enable-nonfree)
+- License         : GNU Lesser General Public License, Version 3 (LGPL-3.0+)
+- Full License    : Included in FFMPEG-LICENSE.txt alongside SnapCore and
+                    viewable inside SnapCore (Settings -> General -> Licenses).
+                    Online: https://www.gnu.org/licenses/lgpl-3.0.html
+                            https://www.gnu.org/licenses/gpl-3.0.html
+- Source Code     : Official FFmpeg source code (release 9.1 / commit
+                    8012bd6348): https://ffmpeg.org/download.html
+                    https://git.ffmpeg.org/ffmpeg.git
+                    Build scripts & exact recipe:
+                    https://github.com/BtbN/FFmpeg-Builds
+
+The bundled ffmpeg.exe is distributed unmodified. Users may inspect its exact
+build configuration at any time by running `ffmpeg.exe -buildconf` and
+`ffmpeg.exe -L`, or replace the bundled executable with any compatible build.
+
+--------------------------------------------------------------------------------
+2. Phosphor Icons & egui-phosphor
+--------------------------------------------------------------------------------
+- Phosphor Icons : Copyright (c) 2020-2021 Phosphor Icons — MIT License
+  https://phosphoricons.com/
+- egui-phosphor  : Copyright (c) 2023 Romet Tagobert — MIT License
+
+--------------------------------------------------------------------------------
+3. Rust Open-Source Crates
+--------------------------------------------------------------------------------
+SnapCore is built with Rust open-source libraries licensed under MIT,
+Apache-2.0, Zlib, or BSD-style permissive licenses, including:
+- egui / eframe (MIT OR Apache-2.0)
+- image / gif / color_quant (MIT OR Apache-2.0)
+- windows / windows-core (MIT OR Apache-2.0)
+- global-hotkey / tray-icon / arboard / rfd (MIT OR Apache-2.0)
+- serde / toml / chrono / directories / tracing / thiserror (MIT OR Apache-2.0)
+
+Full license texts for MIT and Apache-2.0 are available at:
+- https://opensource.org/licenses/MIT
+- https://www.apache.org/licenses/LICENSE-2.0
